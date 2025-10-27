@@ -1,6 +1,6 @@
 # Build Outcome Prediction for CI/CD Using Pre-Execution SDLC Metrics
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.17451718.svg)](https://doi.org/10.5281/zenodo.17451718)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.17451762.svg)](https://doi.org/10.5281/zenodo.17451762)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 
@@ -440,7 +440,7 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 
 - 📄 **Paper**: [MDPI AI Journal](https://www.mdpi.com/journal/ai) (link to be added after publication)
 - 💾 **Dataset**: [TravisTorrent](https://travistorrent.testroots.org/)
-- 🗂️ **Zenodo Archive**: [DOI: 10.5281/zenodo.17451718](https://doi.org/10.5281/zenodo.17451718)
+- 🗂️ **Zenodo Archive**: [DOI: 10.5281/zenodo.17451762](https://doi.org/10.5281/zenodo.17451762)
 - 👨‍💻 **GitHub**: [lnm8910/build-prediction-ci-cd](https://github.com/lnm8910/build-prediction-ci-cd)
 
 ---

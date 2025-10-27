@@ -26,14 +26,14 @@ echo ""
 
 # Commit with message
 echo "💾 Committing changes..."
-git commit -m "Update README with Zenodo DOI: 10.5281/zenodo.17451718
+git commit -m "Update README with Zenodo DOI: 10.5281/zenodo.17451762
 
 - Add permanent Zenodo archive DOI badge
 - Update Zenodo link in Links section
 - Code now permanently archived and citable
 
-DOI: 10.5281/zenodo.17451718
-Archive: https://doi.org/10.5281/zenodo.17451718"
+DOI: 10.5281/zenodo.17451762
+Archive: https://doi.org/10.5281/zenodo.17451762"
 
 echo ""
 
@@ -47,7 +47,7 @@ echo "✅ README updated with Zenodo DOI!"
 echo "=========================================="
 echo ""
 echo "🔗 Your repository: https://github.com/lnm8910/build-prediction-ci-cd"
-echo "📦 Zenodo archive: https://doi.org/10.5281/zenodo.17451718"
+echo "📦 Zenodo archive: https://doi.org/10.5281/zenodo.17451762"
 echo ""
 echo "Next steps:"
 echo "1. Verify update at: https://github.com/lnm8910/build-prediction-ci-cd"
