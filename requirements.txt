@@ -1,0 +1,23 @@
+# Build Prediction CI/CD - Python Dependencies
+# For paper: "Build Outcome Prediction for Continuous Integration"
+# Authors: Rangari, Mishra, Nagrare, Nayak
+# Published: MDPI AI Journal, 2025
+
+# Core ML Libraries
+pandas==2.0.3        # Data manipulation and analysis
+numpy==1.24.3        # Numerical computing
+scikit-learn==1.3.2  # Machine learning algorithms (Random Forest, Gradient Boosting, Logistic Regression)
+
+# Visualization
+matplotlib==3.7.2    # Plotting and figure generation
+
+# Model Persistence
+joblib==1.3.2        # Saving/loading trained models and scalers
+
+# Optional: Enhanced Analysis
+# scipy==1.11.2      # Statistical functions (if needed for advanced tests)
+# seaborn==0.12.2    # Enhanced visualizations (optional)
+
+# Development Tools (Optional)
+# jupyter==1.0.0     # For interactive exploration
+# ipython==8.14.0    # Enhanced Python shell

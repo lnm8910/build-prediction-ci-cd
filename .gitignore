@@ -1,0 +1,75 @@
+# Build Prediction CI/CD - Git Ignore File
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.venv
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# Data Files (TravisTorrent dataset is large - don't commit)
+*.csv
+*.csv.gz
+data/final-2017-01-25.csv
+data/final-2017-01-25.csv.gz
+data/travis_sdlc_export/
+
+# Trained Models (outputs, not code - don't commit)
+*.pkl
+*.joblib
+*.h5
+*.model
+
+# Generated Figures (outputs - don't commit)
+*.pdf
+*.png
+figures/*.pdf
+figures/*.png
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary Files
+*.tmp
+*.bak
+*.swp
